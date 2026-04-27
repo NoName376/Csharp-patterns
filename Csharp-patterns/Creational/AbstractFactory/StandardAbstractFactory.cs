@@ -13,8 +13,8 @@ public static class AbstractFactoryTest
 
 public interface IUiFactory
 {
-    IButton CreateButton();
-    IWindow CreateWindow();
+    public IButton CreateButton();
+    public IWindow CreateWindow();
 }
 
 public class WinFactory : IUiFactory
