@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Csharp-patterns", "Csharp-patterns\Csharp-patterns.csproj", "{1E845D18-00BD-41D3-8D11-EE126383B372}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E845D18-00BD-41D3-8D11-EE126383B372}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E845D18-00BD-41D3-8D11-EE126383B372}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E845D18-00BD-41D3-8D11-EE126383B372}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E845D18-00BD-41D3-8D11-EE126383B372}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
